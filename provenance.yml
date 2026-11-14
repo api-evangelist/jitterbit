@@ -11,11 +11,20 @@ artifacts:
   authentication/jitterbit-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/jitterbit-changelog.yml:
     method: searched
     evidence: declared in the artifact
   cli/jitterbit-cli.yml:
     method: searched
+    evidence: declared in the artifact
+  compliance/jitterbit-compliance.yml:
+    method: harvested
     evidence: declared in the artifact
   components/jitterbit-components.yml:
     method: searched
@@ -28,6 +37,9 @@ artifacts:
     evidence: declared in the artifact
   data-model/jitterbit-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  deprecation/jitterbit-deprecation-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/jitterbit-problem-types.yml:
     method: searched
@@ -44,6 +56,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/jitterbit-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -56,7 +71,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -122,6 +137,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/jitterbit-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -167,6 +185,9 @@ artifacts:
     evidence: declared in the artifact
   plans/jitterbit-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  privacy/jitterbit-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/jitterbit-rate-limits.yml:
     method: searched
